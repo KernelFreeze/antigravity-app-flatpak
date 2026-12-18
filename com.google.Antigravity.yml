@@ -67,9 +67,9 @@ modules:
           - x86_64
         # Versioned build URL, resolved by scripts/update_antigravity.py from the
         # feed the app's own updater reads.
-        url: https://storage.googleapis.com/antigravity-public/antigravity-hub/2.34.0-5887025308631040/linux-x64/Antigravity.tar.gz
-        sha256: 478c68f86c9ef61a502185a39e9ceec66b1276a6a53b191a19b0d9ce869836db
-        size: 211201084
+        url: https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/linux-x64/Antigravity.tar.gz
+        sha256: f807912584b54b3f0757c9b26e305bd338cd3c71ee29f34145e32441ae0b2cdd
+        size: 228465491
       - type: file
         path: apply_extra.sh
       - type: file
